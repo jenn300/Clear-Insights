@@ -1,0 +1,13 @@
+Customer,Month,Revenue,Seats,Marketing Spend,Fixed Costs,New Customers,Employees
+Customer A,2024-01,1000,10,500,2000,2,5
+Customer B,2024-01,2000,20,300,2000,1,5
+Customer C,2024-01,1500,15,400,2000,1,5
+Customer A,2024-02,1200,12,600,2000,3,6
+Customer B,2024-02,2200,22,350,2000,2,6
+Customer C,2024-02,1800,18,450,2000,2,6
+Customer D,2024-02,2500,25,700,2000,4,6
+Customer A,2024-03,1400,14,650,2000,2,6
+Customer B,2024-03,2400,24,400,2000,1,6
+Customer C,2024-03,2000,20,500,2000,2,6
+Customer D,2024-03,2800,28,750,2000,3,6
+Customer E,2024-03,3000,30,800,2000,5,6 

@@ -1,0 +1,14 @@
+﻿# Node/Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Env & local config
+.env
+.env.*
+*.local
+
+# OS/Editor junk
+.DS_Store
+Thumbs.db
